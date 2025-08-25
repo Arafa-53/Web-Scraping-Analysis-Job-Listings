@@ -1,0 +1,701 @@
+Title,Company,Location,Description,Clean_Description,Polarity,Sentiment
+Senior Python Developer,"Payne, Roberts and Davis","Stewartbury, AA","Stewartbury, AA
+      
+
+2021-04-08","stewartbury, aa
+      
+
+2021-04-08",0.0,Neutral
+Energy engineer,Vasquez-Davidson,"Christopherville, AA","Christopherville, AA
+      
+
+2021-04-08","christopherville, aa
+      
+
+2021-04-08",0.0,Neutral
+Legal executive,"Jackson, Chambers and Levy","Port Ericaburgh, AA","Port Ericaburgh, AA
+      
+
+2021-04-08","port ericaburgh, aa
+      
+
+2021-04-08",0.0,Neutral
+Fitness centre manager,Savage-Bradley,"East Seanview, AP","East Seanview, AP
+      
+
+2021-04-08","east seanview, ap
+      
+
+2021-04-08",0.0,Neutral
+Product manager,Ramirez Inc,"North Jamieview, AP","North Jamieview, AP
+      
+
+2021-04-08","north jamieview, ap
+      
+
+2021-04-08",0.0,Neutral
+Medical technical officer,Rogers-Yates,"Davidville, AP","Davidville, AP
+      
+
+2021-04-08","davidville, ap
+      
+
+2021-04-08",0.0,Neutral
+Physiological scientist,Kramer-Klein,"South Christopher, AE","South Christopher, AE
+      
+
+2021-04-08","south christopher, ae
+      
+
+2021-04-08",0.0,Neutral
+Textile designer,Meyers-Johnson,"Port Jonathan, AE","Port Jonathan, AE
+      
+
+2021-04-08","port jonathan, ae
+      
+
+2021-04-08",0.0,Neutral
+Television floor manager,Hughes-Williams,"Osbornetown, AE","Osbornetown, AE
+      
+
+2021-04-08","osbornetown, ae
+      
+
+2021-04-08",0.0,Neutral
+Waste management officer,"Jones, Williams and Villa","Scotttown, AP","Scotttown, AP
+      
+
+2021-04-08","scotttown, ap
+      
+
+2021-04-08",0.0,Neutral
+Software Engineer (Python),Garcia PLC,"Ericberg, AE","Ericberg, AE
+      
+
+2021-04-08","ericberg, ae
+      
+
+2021-04-08",0.0,Neutral
+Interpreter,Gregory and Sons,"Ramireztown, AE","Ramireztown, AE
+      
+
+2021-04-08","ramireztown, ae
+      
+
+2021-04-08",0.0,Neutral
+Architect,"Clark, Garcia and Sosa","Figueroaview, AA","Figueroaview, AA
+      
+
+2021-04-08","figueroaview, aa
+      
+
+2021-04-08",0.0,Neutral
+Meteorologist,Bush PLC,"Kelseystad, AA","Kelseystad, AA
+      
+
+2021-04-08","kelseystad, aa
+      
+
+2021-04-08",0.0,Neutral
+Audiological scientist,Salazar-Meyers,"Williamsburgh, AE","Williamsburgh, AE
+      
+
+2021-04-08","williamsburgh, ae
+      
+
+2021-04-08",0.0,Neutral
+English as a second language teacher,"Parker, Murphy and Brooks","Mitchellburgh, AE","Mitchellburgh, AE
+      
+
+2021-04-08","mitchellburgh, ae
+      
+
+2021-04-08",0.0,Neutral
+Surgeon,Cruz-Brown,"West Jessicabury, AA","West Jessicabury, AA
+      
+
+2021-04-08","west jessicabury, aa
+      
+
+2021-04-08",0.0,Neutral
+Equities trader,Macdonald-Ferguson,"Maloneshire, AE","Maloneshire, AE
+      
+
+2021-04-08","maloneshire, ae
+      
+
+2021-04-08",0.0,Neutral
+Newspaper journalist,"Williams, Peterson and Rojas","Johnsonton, AA","Johnsonton, AA
+      
+
+2021-04-08","johnsonton, aa
+      
+
+2021-04-08",0.0,Neutral
+Materials engineer,Smith and Sons,"South Davidtown, AP","South Davidtown, AP
+      
+
+2021-04-08","south davidtown, ap
+      
+
+2021-04-08",0.0,Neutral
+Python Programmer (Entry-Level),"Moss, Duncan and Allen","Port Sara, AE","Port Sara, AE
+      
+
+2021-04-08","port sara, ae
+      
+
+2021-04-08",0.0,Neutral
+Product/process development scientist,Gomez-Carroll,"Marktown, AA","Marktown, AA
+      
+
+2021-04-08","marktown, aa
+      
+
+2021-04-08",0.0,Neutral
+"Scientist, research (maths)","Manning, Welch and Herring","Laurenland, AE","Laurenland, AE
+      
+
+2021-04-08","laurenland, ae
+      
+
+2021-04-08",0.0,Neutral
+Ecologist,"Lee, Gutierrez and Brown","Lauraton, AP","Lauraton, AP
+      
+
+2021-04-08","lauraton, ap
+      
+
+2021-04-08",0.0,Neutral
+Materials engineer,"Davis, Serrano and Cook","South Tammyberg, AP","South Tammyberg, AP
+      
+
+2021-04-08","south tammyberg, ap
+      
+
+2021-04-08",0.0,Neutral
+Historic buildings inspector/conservation officer,Smith LLC,"North Brandonville, AP","North Brandonville, AP
+      
+
+2021-04-08","north brandonville, ap
+      
+
+2021-04-08",0.0,Neutral
+Data scientist,Thomas Group,"Port Robertfurt, AA","Port Robertfurt, AA
+      
+
+2021-04-08","port robertfurt, aa
+      
+
+2021-04-08",0.0,Neutral
+Psychiatrist,Silva-King,"Burnettbury, AE","Burnettbury, AE
+      
+
+2021-04-08","burnettbury, ae
+      
+
+2021-04-08",0.0,Neutral
+Structural engineer,Pierce-Long,"Herbertside, AA","Herbertside, AA
+      
+
+2021-04-08","herbertside, aa
+      
+
+2021-04-08",0.0,Neutral
+Immigration officer,Walker-Simpson,"Christopherport, AP","Christopherport, AP
+      
+
+2021-04-08","christopherport, ap
+      
+
+2021-04-08",0.0,Neutral
+Python Programmer (Entry-Level),Cooper and Sons,"West Victor, AE","West Victor, AE
+      
+
+2021-04-08","west victor, ae
+      
+
+2021-04-08",0.0,Neutral
+Neurosurgeon,"Donovan, Gonzalez and Figueroa","Port Aaron, AP","Port Aaron, AP
+      
+
+2021-04-08","port aaron, ap
+      
+
+2021-04-08",0.0,Neutral
+Broadcast engineer,"Morgan, Butler and Bennett","Loribury, AA","Loribury, AA
+      
+
+2021-04-08","loribury, aa
+      
+
+2021-04-08",0.0,Neutral
+Make,Snyder-Lee,"Angelastad, AP","Angelastad, AP
+      
+
+2021-04-08","angelastad, ap
+      
+
+2021-04-08",0.0,Neutral
+"Nurse, adult",Harris PLC,"Larrytown, AE","Larrytown, AE
+      
+
+2021-04-08","larrytown, ae
+      
+
+2021-04-08",0.0,Neutral
+Air broker,Washington PLC,"West Colin, AP","West Colin, AP
+      
+
+2021-04-08","west colin, ap
+      
+
+2021-04-08",0.0,Neutral
+"Editor, film/video","Brown, Price and Campbell","West Stephanie, AP","West Stephanie, AP
+      
+
+2021-04-08","west stephanie, ap
+      
+
+2021-04-08",0.0,Neutral
+"Production assistant, radio",Mcgee PLC,"Laurentown, AP","Laurentown, AP
+      
+
+2021-04-08","laurentown, ap
+      
+
+2021-04-08",0.0,Neutral
+"Engineer, communications",Dixon Inc,"Wrightberg, AP","Wrightberg, AP
+      
+
+2021-04-08","wrightberg, ap
+      
+
+2021-04-08",0.0,Neutral
+Sales executive,"Thompson, Sheppard and Ward","Alberttown, AE","Alberttown, AE
+      
+
+2021-04-08","alberttown, ae
+      
+
+2021-04-08",0.0,Neutral
+Software Developer (Python),Adams-Brewer,"Brockburgh, AE","Brockburgh, AE
+      
+
+2021-04-08","brockburgh, ae
+      
+
+2021-04-08",0.0,Neutral
+Futures trader,Schneider-Brady,"North Jason, AE","North Jason, AE
+      
+
+2021-04-08","north jason, ae
+      
+
+2021-04-08",0.0,Neutral
+Tour manager,Gonzales-Frank,"Arnoldhaven, AE","Arnoldhaven, AE
+      
+
+2021-04-08","arnoldhaven, ae
+      
+
+2021-04-08",0.0,Neutral
+Cytogeneticist,Smith-Wong,"Lake Destiny, AP","Lake Destiny, AP
+      
+
+2021-04-08","lake destiny, ap
+      
+
+2021-04-08",0.0,Neutral
+"Designer, multimedia",Pierce-Herrera,"South Timothyburgh, AP","South Timothyburgh, AP
+      
+
+2021-04-08","south timothyburgh, ap
+      
+
+2021-04-08",0.0,Neutral
+Trade union research officer,"Aguilar, Rivera and Quinn","New Jimmyton, AE","New Jimmyton, AE
+      
+
+2021-04-08","new jimmyton, ae
+      
+
+2021-04-08",0.13636363636363635,Positive
+"Chemist, analytical","Lowe, Barnes and Thomas","New Lucasbury, AP","New Lucasbury, AP
+      
+
+2021-04-08","new lucasbury, ap
+      
+
+2021-04-08",0.13636363636363635,Positive
+"Programmer, multimedia","Lewis, Gonzalez and Vasquez","Port Cory, AE","Port Cory, AE
+      
+
+2021-04-08","port cory, ae
+      
+
+2021-04-08",0.0,Neutral
+"Engineer, broadcasting (operations)",Taylor PLC,"Gileston, AA","Gileston, AA
+      
+
+2021-04-08","gileston, aa
+      
+
+2021-04-08",0.0,Neutral
+"Teacher, primary school","Oliver, Jones and Ramirez","Cindyshire, AA","Cindyshire, AA
+      
+
+2021-04-08","cindyshire, aa
+      
+
+2021-04-08",0.0,Neutral
+Python Developer,Rivera and Sons,"East Michaelfort, AA","East Michaelfort, AA
+      
+
+2021-04-08","east michaelfort, aa
+      
+
+2021-04-08",0.0,Neutral
+Manufacturing systems engineer,Garcia PLC,"Joybury, AE","Joybury, AE
+      
+
+2021-04-08","joybury, ae
+      
+
+2021-04-08",0.0,Neutral
+"Producer, television/film/video","Johnson, Wells and Kramer","Emmatown, AE","Emmatown, AE
+      
+
+2021-04-08","emmatown, ae
+      
+
+2021-04-08",0.0,Neutral
+"Scientist, forensic",Gonzalez LLC,"Colehaven, AP","Colehaven, AP
+      
+
+2021-04-08","colehaven, ap
+      
+
+2021-04-08",0.0,Neutral
+Bonds trader,"Morgan, White and Macdonald","Port Coryton, AE","Port Coryton, AE
+      
+
+2021-04-08","port coryton, ae
+      
+
+2021-04-08",0.0,Neutral
+Editorial assistant,Robinson-Fitzpatrick,"Amyborough, AA","Amyborough, AA
+      
+
+2021-04-08","amyborough, aa
+      
+
+2021-04-08",0.0,Neutral
+Photographer,"Waters, Wilson and Hoover","Reynoldsville, AA","Reynoldsville, AA
+      
+
+2021-04-08","reynoldsville, aa
+      
+
+2021-04-08",0.0,Neutral
+Retail banker,Hill LLC,"Port Billy, AP","Port Billy, AP
+      
+
+2021-04-08","port billy, ap
+      
+
+2021-04-08",0.0,Neutral
+Jewellery designer,Li-Gregory,"Adamburgh, AA","Adamburgh, AA
+      
+
+2021-04-08","adamburgh, aa
+      
+
+2021-04-08",0.0,Neutral
+Ophthalmologist,"Fisher, Ryan and Coleman","Wilsonmouth, AA","Wilsonmouth, AA
+      
+
+2021-04-08","wilsonmouth, aa
+      
+
+2021-04-08",0.0,Neutral
+"Back-End Web Developer (Python, Django)",Stewart-Alexander,"South Kimberly, AA","South Kimberly, AA
+      
+
+2021-04-08","south kimberly, aa
+      
+
+2021-04-08",0.0,Neutral
+Licensed conveyancer,Abbott and Sons,"Benjaminland, AP","Benjaminland, AP
+      
+
+2021-04-08","benjaminland, ap
+      
+
+2021-04-08",0.0,Neutral
+Futures trader,"Bryant, Santana and Davenport","Zacharyport, AA","Zacharyport, AA
+      
+
+2021-04-08","zacharyport, aa
+      
+
+2021-04-08",0.0,Neutral
+Counselling psychologist,Smith PLC,"Port Devonville, AE","Port Devonville, AE
+      
+
+2021-04-08","port devonville, ae
+      
+
+2021-04-08",0.0,Neutral
+Insurance underwriter,Patterson-Singh,"East Thomas, AE","East Thomas, AE
+      
+
+2021-04-08","east thomas, ae
+      
+
+2021-04-08",0.0,Neutral
+"Engineer, automotive",Martinez-Berry,"New Jeffrey, AP","New Jeffrey, AP
+      
+
+2021-04-08","new jeffrey, ap
+      
+
+2021-04-08",0.13636363636363635,Positive
+"Producer, radio","May, Taylor and Fisher","Davidside, AA","Davidside, AA
+      
+
+2021-04-08","davidside, aa
+      
+
+2021-04-08",0.0,Neutral
+Dispensing optician,"Bailey, Owen and Thompson","Jamesville, AA","Jamesville, AA
+      
+
+2021-04-08","jamesville, aa
+      
+
+2021-04-08",0.0,Neutral
+"Designer, fashion/clothing",Vasquez Ltd,"New Kelly, AP","New Kelly, AP
+      
+
+2021-04-08","new kelly, ap
+      
+
+2021-04-08",0.13636363636363635,Positive
+Chartered loss adjuster,Leblanc LLC,"Lake Antonio, AA","Lake Antonio, AA
+      
+
+2021-04-08","lake antonio, aa
+      
+
+2021-04-08",0.0,Neutral
+"Back-End Web Developer (Python, Django)","Jackson, Ali and Mckee","New Elizabethside, AA","New Elizabethside, AA
+      
+
+2021-04-08","new elizabethside, aa
+      
+
+2021-04-08",0.13636363636363635,Positive
+Forest/woodland manager,"Blankenship, Knight and Powell","Millsbury, AE","Millsbury, AE
+      
+
+2021-04-08","millsbury, ae
+      
+
+2021-04-08",0.0,Neutral
+Clinical cytogeneticist,"Patton, Haynes and Jones","Lloydton, AP","Lloydton, AP
+      
+
+2021-04-08","lloydton, ap
+      
+
+2021-04-08",0.0,Neutral
+Print production planner,Wood Inc,"Port Jeremy, AA","Port Jeremy, AA
+      
+
+2021-04-08","port jeremy, aa
+      
+
+2021-04-08",0.0,Neutral
+Systems developer,Collins Group,"New Elizabethtown, AA","New Elizabethtown, AA
+      
+
+2021-04-08","new elizabethtown, aa
+      
+
+2021-04-08",0.13636363636363635,Positive
+Graphic designer,Flores-Nelson,"Charlesstad, AE","Charlesstad, AE
+      
+
+2021-04-08","charlesstad, ae
+      
+
+2021-04-08",0.0,Neutral
+Writer,"Mitchell, Jones and Olson","Josephbury, AE","Josephbury, AE
+      
+
+2021-04-08","josephbury, ae
+      
+
+2021-04-08",0.0,Neutral
+Field seismologist,Howard Group,"Seanfurt, AA","Seanfurt, AA
+      
+
+2021-04-08","seanfurt, aa
+      
+
+2021-04-08",0.0,Neutral
+Chief Strategy Officer,Kramer-Edwards,"Williambury, AA","Williambury, AA
+      
+
+2021-04-08","williambury, aa
+      
+
+2021-04-08",0.0,Neutral
+Air cabin crew,Berry-Houston,"South Jorgeside, AP","South Jorgeside, AP
+      
+
+2021-04-08","south jorgeside, ap
+      
+
+2021-04-08",0.0,Neutral
+Python Programmer (Entry-Level),Mathews Inc,"Robertborough, AP","Robertborough, AP
+      
+
+2021-04-08","robertborough, ap
+      
+
+2021-04-08",0.0,Neutral
+Warden/ranger,Riley-Johnson,"South Saratown, AP","South Saratown, AP
+      
+
+2021-04-08","south saratown, ap
+      
+
+2021-04-08",0.0,Neutral
+Sports therapist,Spencer and Sons,"Hullview, AA","Hullview, AA
+      
+
+2021-04-08","hullview, aa
+      
+
+2021-04-08",0.0,Neutral
+Arts development officer,Camacho-Sanchez,"Philipland, AP","Philipland, AP
+      
+
+2021-04-08","philipland, ap
+      
+
+2021-04-08",0.0,Neutral
+Printmaker,Oliver and Sons,"North Patty, AE","North Patty, AE
+      
+
+2021-04-08","north patty, ae
+      
+
+2021-04-08",0.0,Neutral
+Health and safety adviser,Eaton PLC,"North Stephen, AE","North Stephen, AE
+      
+
+2021-04-08","north stephen, ae
+      
+
+2021-04-08",0.0,Neutral
+Manufacturing systems engineer,Stanley-Frederick,"Stevensland, AP","Stevensland, AP
+      
+
+2021-04-08","stevensland, ap
+      
+
+2021-04-08",0.0,Neutral
+"Programmer, applications",Bradley LLC,"Reyesstad, AE","Reyesstad, AE
+      
+
+2021-04-08","reyesstad, ae
+      
+
+2021-04-08",0.0,Neutral
+Medical physicist,"Parker, Goodwin and Zavala","Bellberg, AP","Bellberg, AP
+      
+
+2021-04-08","bellberg, ap
+      
+
+2021-04-08",0.0,Neutral
+Media planner,Kim-Miles,"North Johnland, AE","North Johnland, AE
+      
+
+2021-04-08","north johnland, ae
+      
+
+2021-04-08",0.0,Neutral
+Software Developer (Python),Moreno-Rodriguez,"Martinezburgh, AE","Martinezburgh, AE
+      
+
+2021-04-08","martinezburgh, ae
+      
+
+2021-04-08",0.0,Neutral
+"Surveyor, land/geomatics",Brown-Ortiz,"Joshuatown, AE","Joshuatown, AE
+      
+
+2021-04-08","joshuatown, ae
+      
+
+2021-04-08",0.0,Neutral
+Legal executive,Hartman PLC,"West Ericstad, AA","West Ericstad, AA
+      
+
+2021-04-08","west ericstad, aa
+      
+
+2021-04-08",0.0,Neutral
+"Librarian, academic",Brooks Inc,"Tuckertown, AE","Tuckertown, AE
+      
+
+2021-04-08","tuckertown, ae
+      
+
+2021-04-08",0.0,Neutral
+Barrister,Washington-Castillo,"Perezton, AE","Perezton, AE
+      
+
+2021-04-08","perezton, ae
+      
+
+2021-04-08",0.0,Neutral
+Museum/gallery exhibitions officer,"Nguyen, Yoder and Petty","Lake Abigail, AE","Lake Abigail, AE
+      
+
+2021-04-08","lake abigail, ae
+      
+
+2021-04-08",0.0,Neutral
+"Radiographer, diagnostic",Holder LLC,"Jacobshire, AP","Jacobshire, AP
+      
+
+2021-04-08","jacobshire, ap
+      
+
+2021-04-08",0.0,Neutral
+Database administrator,Yates-Ferguson,"Port Susan, AE","Port Susan, AE
+      
+
+2021-04-08","port susan, ae
+      
+
+2021-04-08",0.0,Neutral
+Furniture designer,Ortega-Lawrence,"North Tiffany, AA","North Tiffany, AA
+      
+
+2021-04-08","north tiffany, aa
+      
+
+2021-04-08",0.0,Neutral
+Ship broker,"Fuentes, Walls and Castro","Michelleville, AP","Michelleville, AP
+      
+
+2021-04-08","michelleville, ap
+      
+
+2021-04-08",0.0,Neutral
